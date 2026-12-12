@@ -1,0 +1,234 @@
+2026-12-10 20:32:01,681 INFO Collector started districts=38 workers=6 timeout=15.0s retries=2 output_dir=D:\project 2\weather-predictoin\data\observations
+2026-12-10 20:32:03,075 INFO Collected district=Ariyalur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:03,086 INFO Collected district=Dharmapuri observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:03,086 INFO Collected district=Chennai observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:03,086 INFO Collected district=Coimbatore observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:03,100 INFO Collected district=Chengalpattu observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:03,999 INFO Collected district=Cuddalore observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,449 INFO Collected district=Kanchipuram observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,481 INFO Collected district=Dindigul observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,481 INFO Collected district=Kallakurichi observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,497 INFO Collected district=Erode observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,503 INFO Collected district=Kanyakumari observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:04,828 INFO Collected district=Karur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:06,082 INFO Collected district=Krishnagiri observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:06,242 INFO Collected district=Madurai observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:06,443 INFO Collected district=Namakkal observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:06,477 INFO Collected district=Nagapattinam observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:06,493 INFO Collected district=Mayiladuthurai observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:07,406 INFO Collected district=Nilgiris observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:09,353 INFO Collected district=Perambalur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:09,666 INFO Collected district=Pudukkottai observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:10,012 INFO Collected district=Ramanathapuram observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:10,052 INFO Collected district=Ranipet observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:10,175 INFO Collected district=Salem observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:11,944 INFO Collected district=Sivaganga observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:13,460 INFO Collected district=Tenkasi observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:13,731 INFO Collected district=Thanjavur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:14,015 INFO Collected district=Theni observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:14,043 INFO Collected district=Thoothukudi observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:14,115 INFO Collected district=Tiruchirappalli observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:15,316 INFO Collected district=Tirunelveli observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:17,172 INFO Collected district=Tirupathur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:17,515 INFO Collected district=Tiruppur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:17,901 INFO Collected district=Tiruvallur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:17,960 INFO Collected district=Tiruvannamalai observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:18,025 INFO Collected district=Tiruvarur observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:18,793 INFO Collected district=Vellore observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:19,882 INFO Collected district=Viluppuram observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:19,917 INFO Collected district=Virudhunagar observation_time=2026-12-10T20:30:00+05:30
+2026-12-10 20:32:19,933 INFO Saved district=Ariyalur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,948 INFO Saved district=Chengalpattu observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,957 INFO Saved district=Chennai observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,957 INFO Saved district=Coimbatore observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,957 INFO Saved district=Cuddalore observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,957 INFO Saved district=Dharmapuri observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,957 INFO Saved district=Dindigul observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,965 INFO Saved district=Erode observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,965 INFO Saved district=Kallakurichi observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,965 INFO Saved district=Kanchipuram observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,965 INFO Saved district=Kanyakumari observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,965 INFO Saved district=Karur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,973 INFO Saved district=Krishnagiri observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,973 INFO Saved district=Madurai observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Mayiladuthurai observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Nagapattinam observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Namakkal observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Nilgiris observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Perambalur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Pudukkottai observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Ramanathapuram observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Ranipet observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,984 INFO Saved district=Salem observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,993 INFO Saved district=Sivaganga observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,993 INFO Saved district=Tenkasi observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,997 INFO Saved district=Thanjavur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,997 INFO Saved district=Theni observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,997 INFO Saved district=Thoothukudi observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:19,997 INFO Saved district=Tiruchirappalli observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,015 INFO Saved district=Tirunelveli observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,015 INFO Saved district=Tirupathur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,015 INFO Saved district=Tiruppur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,026 INFO Saved district=Tiruvallur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,026 INFO Saved district=Tiruvannamalai observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,026 INFO Saved district=Tiruvarur observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,037 INFO Saved district=Vellore observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,037 INFO Saved district=Viluppuram observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,037 INFO Saved district=Virudhunagar observation_time=2026-12-10T20:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-10.jsonl
+2026-12-10 20:32:20,059 INFO Collection summary: {"total_districts": 38, "successful_districts": 38, "failed_districts": 0, "failed_district_names": [], "records_saved": 38, "duplicate_records": 0, "collection_duration_seconds": 18.38, "output_dir": "D:\\project 2\\weather-predictoin\\data\\observations", "log_file": "D:\\project 2\\weather-predictoin\\logs\\weather_collector.log"}
+2026-12-12 13:17:26,115 INFO Collector started districts=38 workers=6 timeout=15.0s retries=2 output_dir=D:\project 2\weather-predictoin\data\observations
+2026-12-12 13:17:28,106 INFO Collected district=Cuddalore observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:28,111 INFO Collected district=Dharmapuri observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:28,500 INFO Collected district=Chengalpattu observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:28,500 INFO Collected district=Chennai observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:28,739 INFO Collected district=Coimbatore observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,194 INFO Collected district=Dindigul observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,216 INFO Collected district=Erode observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,259 INFO Collected district=Ariyalur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,593 INFO Collected district=Kallakurichi observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,595 INFO Collected district=Kanchipuram observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:29,825 INFO Collected district=Kanyakumari observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,277 INFO Collected district=Karur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,303 INFO Collected district=Krishnagiri observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,378 INFO Collected district=Madurai observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,691 INFO Collected district=Mayiladuthurai observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,693 INFO Collected district=Nagapattinam observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:30,912 INFO Collected district=Namakkal observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:31,482 INFO Collected district=Pudukkottai observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:31,781 INFO Collected district=Ramanathapuram observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:31,788 INFO Collected district=Ranipet observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,525 INFO Collected district=Perambalur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,527 INFO Collected district=Nilgiris observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,629 INFO Collected district=Sivaganga observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,879 INFO Collected district=Salem observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,888 INFO Collected district=Thanjavur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:32,902 INFO Collected district=Tenkasi observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:33,609 INFO Collected district=Theni observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:33,632 INFO Collected district=Thoothukudi observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:33,810 INFO Collected district=Tiruchirappalli observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:34,190 INFO Collected district=Tirupathur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:34,190 INFO Collected district=Tiruppur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:34,190 INFO Collected district=Tirunelveli observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:35,903 INFO Collected district=Tiruvallur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,030 INFO Collected district=Tiruvannamalai observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,128 INFO Collected district=Tiruvarur observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,237 INFO Collected district=Vellore observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,237 INFO Collected district=Viluppuram observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,253 INFO Collected district=Virudhunagar observation_time=2026-12-12T13:15:00+05:30
+2026-12-12 13:17:36,253 INFO Saved district=Ariyalur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Chengalpattu observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Chennai observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Coimbatore observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Cuddalore observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Dharmapuri observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Dindigul observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Erode observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Kallakurichi observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Kanchipuram observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Kanyakumari observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Karur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Krishnagiri observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Madurai observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Mayiladuthurai observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Nagapattinam observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Namakkal observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Nilgiris observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Perambalur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Pudukkottai observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Ramanathapuram observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Ranipet observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Salem observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Sivaganga observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tenkasi observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Thanjavur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Theni observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Thoothukudi observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tiruchirappalli observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tirunelveli observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tirupathur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tiruppur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tiruvallur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tiruvannamalai observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Tiruvarur observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Vellore observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,253 INFO Saved district=Viluppuram observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,268 INFO Saved district=Virudhunagar observation_time=2026-12-12T13:15:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:17:36,268 INFO Collection summary: {"total_districts": 38, "successful_districts": 38, "failed_districts": 0, "failed_district_names": [], "records_saved": 38, "duplicate_records": 0, "collection_duration_seconds": 10.14, "output_dir": "D:\\project 2\\weather-predictoin\\data\\observations", "log_file": "D:\\project 2\\weather-predictoin\\logs\\weather_collector.log"}
+2026-12-12 13:42:17,818 INFO Collector started districts=38 workers=6 timeout=15.0s retries=2 output_dir=D:\project 2\weather-predictoin\data\observations
+2026-12-12 13:42:19,297 INFO Collected district=Dharmapuri observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:19,307 INFO Collected district=Cuddalore observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:19,337 INFO Collected district=Chennai observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:19,347 INFO Collected district=Chengalpattu observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:19,351 INFO Collected district=Coimbatore observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:19,351 INFO Collected district=Ariyalur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:20,585 INFO Collected district=Dindigul observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:20,591 INFO Collected district=Kanyakumari observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:20,626 INFO Collected district=Kallakurichi observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:20,872 INFO Collected district=Karur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:20,878 INFO Collected district=Kanchipuram observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:21,738 INFO Collected district=Madurai observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:21,768 INFO Collected district=Krishnagiri observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:21,779 INFO Collected district=Mayiladuthurai observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:21,820 INFO Collected district=Erode observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:22,015 INFO Collected district=Nagapattinam observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:22,018 INFO Collected district=Namakkal observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:22,995 INFO Collected district=Nilgiris observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:23,004 INFO Collected district=Pudukkottai observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:23,012 INFO Collected district=Perambalur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:23,039 INFO Collected district=Ramanathapuram observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:23,191 INFO Collected district=Salem observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:23,213 INFO Collected district=Ranipet observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:24,288 INFO Collected district=Thanjavur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:24,294 INFO Collected district=Tenkasi observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:24,330 INFO Collected district=Sivaganga observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:24,332 INFO Collected district=Theni observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:24,377 INFO Collected district=Tiruchirappalli observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:25,571 INFO Collected district=Tiruppur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:25,580 INFO Collected district=Tiruvannamalai observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:25,598 INFO Collected district=Tirunelveli observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:25,616 INFO Collected district=Tiruvallur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,017 INFO Collected district=Tirupathur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,185 INFO Collected district=Thoothukudi observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,680 INFO Collected district=Tiruvarur observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,718 INFO Collected district=Vellore observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,853 INFO Collected district=Virudhunagar observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,853 INFO Collected district=Viluppuram observation_time=2026-12-12T13:30:00+05:30
+2026-12-12 13:42:26,856 INFO Saved district=Ariyalur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,856 INFO Saved district=Chengalpattu observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,857 INFO Saved district=Chennai observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,857 INFO Saved district=Coimbatore observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,857 INFO Saved district=Cuddalore observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,858 INFO Saved district=Dharmapuri observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,858 INFO Saved district=Dindigul observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,858 INFO Saved district=Erode observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,858 INFO Saved district=Kallakurichi observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,858 INFO Saved district=Kanchipuram observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Kanyakumari observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Karur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Krishnagiri observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Madurai observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Mayiladuthurai observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,859 INFO Saved district=Nagapattinam observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,861 INFO Saved district=Namakkal observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,861 INFO Saved district=Nilgiris observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,861 INFO Saved district=Perambalur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,861 INFO Saved district=Pudukkottai observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,861 INFO Saved district=Ramanathapuram observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,862 INFO Saved district=Ranipet observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,862 INFO Saved district=Salem observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,862 INFO Saved district=Sivaganga observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,862 INFO Saved district=Tenkasi observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,864 INFO Saved district=Thanjavur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,864 INFO Saved district=Theni observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,864 INFO Saved district=Thoothukudi observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,865 INFO Saved district=Tiruchirappalli observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,866 INFO Saved district=Tirunelveli observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,866 INFO Saved district=Tirupathur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Tiruppur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Tiruvallur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Tiruvannamalai observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Tiruvarur observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Vellore observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Viluppuram observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,867 INFO Saved district=Virudhunagar observation_time=2026-12-12T13:30:00+05:30 file=D:\project 2\weather-predictoin\data\observations\live_weather_2026-12-12.jsonl
+2026-12-12 13:42:26,869 INFO Collection summary: {"total_districts": 38, "successful_districts": 38, "failed_districts": 0, "failed_district_names": [], "records_saved": 38, "duplicate_records": 0, "collection_duration_seconds": 9.05, "output_dir": "D:\\project 2\\weather-predictoin\\data\\observations", "log_file": "D:\\project 2\\weather-predictoin\\logs\\weather_collector.log"}

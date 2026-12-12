@@ -1,0 +1,25 @@
+node_modules
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environment files
+.env
+.env.*
+
+# Generated weather datasets and reports (reproducible via scripts/)
+data/raw/
+data/processed/*.csv
+data/predictions/
+reports/*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

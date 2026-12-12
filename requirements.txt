@@ -1,0 +1,6 @@
+# Phase 4 - historical data, offline model training, and live prediction
+# Install with: python -m pip install -r requirements.txt
+pandas==3.1.2
+requests==2.34.2
+numpy==2.5.5
+joblib==1.6.0

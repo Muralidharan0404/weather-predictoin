@@ -1,0 +1,425 @@
+{
+  "format_version": 1,
+  "phase": "3C-3E",
+  "created_at": "2026-12-10T05:39:19.763811+00:00",
+  "model_family": "NumPyMLP",
+  "model_name": "TN-AI-NeuralNet-v1.0",
+  "training_dataset": {
+    "path": "D:\\project 2\\weather-predictoin\\ml\\data\\processed\\tamil_nadu_weather_ml_ready.csv",
+    "rows_used": 80200,
+    "date_range": {
+      "start": "2015-01-08",
+      "end": "2025-12-30"
+    },
+    "districts_present": [
+      "Ariyalur",
+      "Chengalpattu",
+      "Chennai",
+      "Coimbatore",
+      "Cuddalore",
+      "Dharmapuri",
+      "Dindigul",
+      "Erode",
+      "Kallakurichi",
+      "Kanchipuram",
+      "Kanyakumari",
+      "Karur",
+      "Krishnagiri",
+      "Madurai",
+      "Mayiladuthurai",
+      "Nagapattinam",
+      "Namakkal",
+      "Nilgiris",
+      "Perambalur",
+      "Pudukkottai"
+    ],
+    "districts_missing": [
+      "Ramanathapuram",
+      "Ranipet",
+      "Salem",
+      "Sivaganga",
+      "Tenkasi",
+      "Thanjavur",
+      "Theni",
+      "Thoothukudi",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Tirupathur",
+      "Tiruppur",
+      "Tiruvallur",
+      "Tiruvannamalai",
+      "Tiruvarur",
+      "Vellore",
+      "Viluppuram",
+      "Virudhunagar"
+    ]
+  },
+  "features": [
+    "latitude",
+    "longitude",
+    "day",
+    "month",
+    "year",
+    "season_code",
+    "temperature_2m",
+    "temperature_2m_min",
+    "temperature_2m_max",
+    "relative_humidity_2m",
+    "precipitation",
+    "rain",
+    "pressure_msl",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_speed_10m_max",
+    "wind_direction_10m",
+    "previous_day_rainfall",
+    "previous_3day_rainfall",
+    "previous_7day_rainfall",
+    "previous_day_temperature"
+  ],
+  "targets": {
+    "rainfall_classifier": "next_day_rain",
+    "temperature_min_regressor": "next_day_temperature_min",
+    "temperature_max_regressor": "next_day_temperature_max"
+  },
+  "rain_threshold_mm": 1.0,
+  "classification_threshold": 0.4,
+  "split": {
+    "train_end": "2021-12-31",
+    "validation": [
+      "2022-01-01",
+      "2023-12-31"
+    ],
+    "test_start": "2024-01-01",
+    "rows": {
+      "train": 51000,
+      "validation": 14600,
+      "test": 14600
+    },
+    "dates": {
+      "train": [
+        "2015-01-08",
+        "2021-12-31"
+      ],
+      "validation": [
+        "2022-01-01",
+        "2023-12-31"
+      ],
+      "test": [
+        "2024-01-01",
+        "2025-12-30"
+      ]
+    }
+  },
+  "class_balance": {
+    "train": {
+      "n": 51000,
+      "no_rain": 32374,
+      "rain": 18626,
+      "rain_pct": 36.5216
+    },
+    "validation": {
+      "n": 14600,
+      "no_rain": 8547,
+      "rain": 6053,
+      "rain_pct": 41.4589
+    },
+    "test": {
+      "n": 14600,
+      "no_rain": 9102,
+      "rain": 5498,
+      "rain_pct": 37.6575
+    }
+  },
+  "models": {
+    "rainfall_classifier": {
+      "name": "TN-AI-NeuralNet-Rainfall-v1.0",
+      "type": "NumPyMLP",
+      "artifact": "ml\\models\\rainfall_classifier.joblib",
+      "target": "next_day_rain",
+      "threshold": 0.4,
+      "architecture": {
+        "model_type": "numpy_mlp",
+        "task": "classification",
+        "hidden_size": 32,
+        "best_epoch": 44,
+        "best_validation_loss": 0.4642138805411369,
+        "feature_count": 21
+      },
+      "metrics": {
+        "validation": {
+          "n": 14600,
+          "accuracy": 0.771986301369863,
+          "precision": 0.6955211024978467,
+          "recall": 0.8004295390715348,
+          "f1": 0.7442967969890161,
+          "roc_auc": 0.8557950846072438,
+          "pr_auc": 0.8065503741484066,
+          "positive_rate": 0.4145890410958904,
+          "predicted_positive_rate": 0.47712328767123285,
+          "confusion_matrix": {
+            "true_negative": 6426,
+            "false_positive": 2121,
+            "false_negative": 1208,
+            "true_positive": 4845
+          }
+        },
+        "test": {
+          "n": 14600,
+          "accuracy": 0.7497945205479452,
+          "precision": 0.6294010380137467,
+          "recall": 0.8161149508912332,
+          "f1": 0.7106992951611626,
+          "roc_auc": 0.84785438447524,
+          "pr_auc": 0.7758641025151775,
+          "positive_rate": 0.3765753424657534,
+          "predicted_positive_rate": 0.4882876712328767,
+          "confusion_matrix": {
+            "true_negative": 6460,
+            "false_positive": 2642,
+            "false_negative": 1011,
+            "true_positive": 4487
+          }
+        },
+        "test_at_0_5_threshold": {
+          "n": 14600,
+          "accuracy": 0.7755479452054794,
+          "precision": 0.6913665345510943,
+          "recall": 0.7297198981447799,
+          "f1": 0.7100256614458899,
+          "roc_auc": 0.84785438447524,
+          "pr_auc": 0.7758641025151775,
+          "positive_rate": 0.3765753424657534,
+          "predicted_positive_rate": 0.3974657534246575,
+          "confusion_matrix": {
+            "true_negative": 7311,
+            "false_positive": 1791,
+            "false_negative": 1486,
+            "true_positive": 4012
+          }
+        }
+      }
+    },
+    "temperature_min_regressor": {
+      "name": "TN-AI-NeuralNet-TempMin-v1.0",
+      "type": "NumPyMLP",
+      "artifact": "ml\\models\\temperature_min_regressor.joblib",
+      "target": "next_day_temperature_min",
+      "architecture": {
+        "model_type": "numpy_mlp",
+        "task": "regression",
+        "hidden_size": 48,
+        "best_epoch": 120,
+        "best_validation_loss": 0.0378978634378683,
+        "feature_count": 21
+      },
+      "metrics": {
+        "validation": {
+          "n": 14600,
+          "mae": 0.5033565925945133,
+          "rmse": 0.6566312823845064,
+          "r2": 0.9609506789418693
+        },
+        "test": {
+          "n": 14600,
+          "mae": 0.5340103330073515,
+          "rmse": 0.692256533863564,
+          "r2": 0.9557663169680212
+        }
+      }
+    },
+    "temperature_max_regressor": {
+      "name": "TN-AI-NeuralNet-TempMax-v1.0",
+      "type": "NumPyMLP",
+      "artifact": "ml\\models\\temperature_max_regressor.joblib",
+      "target": "next_day_temperature_max",
+      "architecture": {
+        "model_type": "numpy_mlp",
+        "task": "regression",
+        "hidden_size": 48,
+        "best_epoch": 66,
+        "best_validation_loss": 0.08197925989182803,
+        "feature_count": 21
+      },
+      "metrics": {
+        "validation": {
+          "n": 14600,
+          "mae": 0.8500565826547177,
+          "rmse": 1.1376753724191937,
+          "r2": 0.905669494864111
+        },
+        "test": {
+          "n": 14600,
+          "mae": 0.8805932312910416,
+          "rmse": 1.1668594495322198,
+          "r2": 0.9057193820602317
+        }
+      }
+    }
+  },
+  "training_data": {
+    "districts_present": 20,
+    "districts_expected": 38,
+    "districts_missing": [
+      "Ramanathapuram",
+      "Ranipet",
+      "Salem",
+      "Sivaganga",
+      "Tenkasi",
+      "Thanjavur",
+      "Theni",
+      "Thoothukudi",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Tirupathur",
+      "Tiruppur",
+      "Tiruvallur",
+      "Tiruvannamalai",
+      "Tiruvarur",
+      "Vellore",
+      "Viluppuram",
+      "Virudhunagar"
+    ],
+    "coverage_warning": "Models were trained on the districts with genuine daily observations. Live predictions for all 38 districts use Open-Meteo features and district coordinates."
+  },
+  "evaluation_report": "reports\\model_evaluation.json",
+  "district_performance_csv": "reports\\district_performance.csv",
+  "model_comparison_csv": "reports\\model_comparison.csv",
+  "warnings": [
+    "Only 20 of 38 districts have genuine daily observations in the processed dataset.",
+    "The rainfall model predicts a probability and a binary class at a 1.0 mm threshold; it does not predict rainfall millimetres.",
+    "Temperature baselines use the latest observed daily min/max (the previous day's temperature) as the persistence forecast.",
+    "No pre-existing Joblib model artifacts were present when this training run was executed; these artifacts were created offline and are never retrained by API requests."
+  ],
+  "live_input_contract": {
+    "daily_aggregation": {
+      "temperature_2m": "hourly mean",
+      "temperature_2m_min": "hourly minimum",
+      "temperature_2m_max": "hourly maximum",
+      "relative_humidity_2m": "hourly mean",
+      "precipitation": "hourly sum",
+      "rain": "hourly sum",
+      "pressure_msl": "hourly mean",
+      "cloud_cover": "hourly mean",
+      "wind_speed_10m": "hourly mean",
+      "wind_speed_10m_max": "hourly maximum",
+      "wind_direction_10m": "circular mean in degrees"
+    },
+    "lag_features": {
+      "previous_day_rainfall": "precipitation from the previous calendar day",
+      "previous_3day_rainfall": "sum of precipitation over the previous 3 days",
+      "previous_7day_rainfall": "sum of precipitation over the previous 7 days",
+      "previous_day_temperature": "mean temperature from the previous calendar day"
+    },
+    "feature_columns": [
+      "latitude",
+      "longitude",
+      "day",
+      "month",
+      "year",
+      "season_code",
+      "temperature_2m",
+      "temperature_2m_min",
+      "temperature_2m_max",
+      "relative_humidity_2m",
+      "precipitation",
+      "rain",
+      "pressure_msl",
+      "cloud_cover",
+      "wind_speed_10m",
+      "wind_speed_10m_max",
+      "wind_direction_10m",
+      "previous_day_rainfall",
+      "previous_3day_rainfall",
+      "previous_7day_rainfall",
+      "previous_day_temperature"
+    ],
+    "input_ranges": {
+      "latitude": [
+        5.0,
+        16.0
+      ],
+      "longitude": [
+        74.0,
+        83.0
+      ],
+      "day": [
+        1.0,
+        31.0
+      ],
+      "month": [
+        1.0,
+        12.0
+      ],
+      "year": [
+        2000.0,
+        2100.0
+      ],
+      "season_code": [
+        0.0,
+        3.0
+      ],
+      "temperature_2m": [
+        -20.0,
+        60.0
+      ],
+      "temperature_2m_min": [
+        -20.0,
+        60.0
+      ],
+      "temperature_2m_max": [
+        -20.0,
+        60.0
+      ],
+      "relative_humidity_2m": [
+        0.0,
+        100.0
+      ],
+      "precipitation": [
+        0.0,
+        2000.0
+      ],
+      "rain": [
+        0.0,
+        2000.0
+      ],
+      "pressure_msl": [
+        800.0,
+        1100.0
+      ],
+      "cloud_cover": [
+        0.0,
+        100.0
+      ],
+      "wind_speed_10m": [
+        0.0,
+        300.0
+      ],
+      "wind_speed_10m_max": [
+        0.0,
+        300.0
+      ],
+      "wind_direction_10m": [
+        0.0,
+        360.0
+      ],
+      "previous_day_rainfall": [
+        0.0,
+        10000.0
+      ],
+      "previous_3day_rainfall": [
+        0.0,
+        10000.0
+      ],
+      "previous_7day_rainfall": [
+        0.0,
+        10000.0
+      ],
+      "previous_day_temperature": [
+        -20.0,
+        60.0
+      ]
+    },
+    "no_missing_imputation": true
+  }
+}
