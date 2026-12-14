@@ -22,9 +22,12 @@ async function request(path, timeoutMs = 2500) {
       } catch {
         payload = null
       }
-      const error = new Error(
-        (payload && payload.error && payload.error.message) || `API ${res.status}`,
-      )
+      const payloadMessage = payload && payload.error && payload.error.message
+      const fallbackMessage =
+        res.status === 502
+          ? 'Backend API unavailable (502). Start the Node backend on port 4000 and retry.'
+          : `API ${res.status}`
+      const error = new Error(payloadMessage || fallbackMessage)
       error.status = res.status
       error.code = payload && payload.error && payload.error.code
       error.payload = payload
